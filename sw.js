@@ -1,5 +1,5 @@
 const CACHE='sky-smash-v2';
-const FILES=["index.html","manifest.webmanifest","icons/favicon-32.png","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","assets/index-CjvcMceW.js","assets/index-DVcrL284.css"];
+const FILES=["index.html","manifest.webmanifest","icons/favicon-32.png","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","assets/index-BNAJWqM8.js","assets/index-Dn2B0tG2.css"];
 const root = new URL('./', self.location.href);
 const assetUrl = (file) => new URL(file, root).href;
 const ASSETS = [root.href, ...FILES.map(assetUrl)];
