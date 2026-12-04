@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#2f7de1" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Sky Smash" />
+    <title>Sky Smash</title>
+    <link rel="icon" type="image/png" href="./icons/favicon-32.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <script type="module" crossorigin src="./assets/index-CjvcMceW.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DVcrL284.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="view" hidden></canvas>
+
+      <section id="lobby">
+        <div class="sky-deco" aria-hidden="true">
+          <div class="sun"></div>
+          <div class="cloud c1"></div>
+          <div class="cloud c2"></div>
+          <div class="cloud c3"></div>
+          <div class="lobby-plane" aria-hidden="true"><i class="tail"></i><i class="wing"></i><i class="body"></i></div>
+        </div>
+        <h1>Sky Smash</h1>
+        <button id="play" type="button" class="mega play">▶<span>Play</span></button>
+        <button id="open-maps" type="button" class="mega maps">🗺️<span>Maps</span></button>
+      </section>
+
+      <section id="maps" hidden>
+        <div class="maps-top">
+          <button id="maps-back" type="button" class="icon-btn" aria-label="Back">◀</button>
+          <h2>🗺️</h2>
+        </div>
+        <div id="map-grid"></div>
+      </section>
+
+      <div id="hud" hidden>
+        <div id="topbar">
+          <div class="cluster">
+            <button id="btn-home" type="button" class="icon-btn" aria-label="Home">🏠</button>
+            <button id="btn-follow" type="button" class="icon-btn" aria-label="Find a plane">🎯</button>
+            <button id="btn-replay" type="button" hidden aria-label="Replay the crash">
+              <span class="replay-icon">🔁</span>
+              <span id="replay-label">REPLAY</span>
+            </button>
+          </div>
+          <button id="btn-slow" type="button" class="icon-btn slow" aria-label="Slow motion">
+            🐢<span id="slow-label">1x</span>
+          </button>
+        </div>
+
+        <div id="zoom-stack">
+          <button id="zoom-in" type="button" class="icon-btn" aria-label="Zoom in">＋</button>
+          <button id="zoom-out" type="button" class="icon-btn" aria-label="Zoom out">－</button>
+        </div>
+
+        <div id="countdown" hidden></div>
+
+        <div id="landbar" hidden></div>
+        <div id="sheet" hidden>
+          <div class="sheet-head">
+            <div class="cats" id="cats"></div>
+            <button id="sheet-close" type="button" class="x-btn" aria-label="Close">✕</button>
+          </div>
+          <div id="plane-row"></div>
+          <button id="sheet-bunch" type="button" class="bunch" aria-label="Spawn a bunch of planes">✈️✈️✈️</button>
+        </div>
+
+        <div id="bottom">
+          <div id="dock">
+            <button id="btn-spawn" type="button" class="icon-btn" aria-label="Planes">✈️</button>
+            <button id="btn-bunch" type="button" class="icon-btn bunch-dock" aria-label="Spawn a bunch"><span>✈️</span><span>×8</span></button>
+            <button id="btn-land" type="button" class="icon-btn" aria-label="Make land">⛰️</button>
+            <button id="btn-runway" type="button" class="icon-btn" aria-label="Add a runway">🛫</button>
+            <button id="btn-tornado" type="button" class="icon-btn" aria-label="Tornado">🌪️</button>
+            <button id="btn-truck" type="button" class="icon-btn" aria-label="Fire truck">🚒</button>
+            <button id="btn-night" type="button" class="icon-btn" aria-label="Day and night">🌙</button>
+            <button id="btn-clear" type="button" class="icon-btn" aria-label="Clear wreckage">🧹</button>
+          </div>
+          <button id="btn-crash" type="button" aria-label="Start the crash">CRASH!</button>
+        </div>
+
+        <div id="speed-pop" hidden>
+          <button id="speed-x" type="button" class="x-btn" aria-label="Close">✕</button>
+          <button id="pitch-up" type="button" class="pitch" aria-label="Nose up">▲</button>
+          <div class="speed-row">
+            <button id="speed-slower" type="button" aria-label="Slower">−</button>
+            <input id="speed-slider" type="range" min="0" max="1000" value="400" aria-label="Speed" />
+            <button id="speed-faster" type="button" aria-label="Faster">＋</button>
+          </div>
+          <button id="pitch-down" type="button" class="pitch" aria-label="Nose down">▼</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
